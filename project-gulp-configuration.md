@@ -1,3 +1,4 @@
+```javascript
   "gulp":{
     "sass":{
       "debugInfo": true,
@@ -41,3 +42,4 @@
       }
     }
   }
+```
