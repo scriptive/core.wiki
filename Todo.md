@@ -1,8 +1,8 @@
-  * `gulp` :seedling:
-  * `gulp` Option :seedling:
-  * `npm run download` :seedling:
-  * `npm run build` :seedling:
-  * `npm run developer` :seedling:
-  * `npm run create` :seedling:
-  * `npm run connect` :seedling:
-  * `npm run disconnect` :seedling:
+- [x] `gulp` :seedling:
+- [x] `gulp` Option :seedling:
+- [x] `npm run download` :seedling:
+- [x] `npm run build` :seedling:
+- [x] `npm run developer` :seedling:
+- [x] `npm run create` :seedling:
+- [x] `npm run connect` :seedling:
+- [x] `npm run disconnect` :seedling:
