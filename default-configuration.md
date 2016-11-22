@@ -1,0 +1,237 @@
+```json
+{
+  "common": {
+    "name": "scriptive",
+    "unique": ".n-.o-.v-build-.b",
+    "version": "1.0.1",
+    "build": "1.2.0",
+    "library": {},
+    "public": {
+      "root": "public"
+    },
+    "docs": {
+      "root": "docs"
+    },
+    "asset": {
+      "root": "asset"
+    },
+    "config": {
+      "root": "config"
+    },
+    "image": {
+      "root": "image"
+    },
+    "dev": {
+      "root": "dev",
+      "lib": "lib"
+    },
+    "dist": {
+      "root": "dist",
+      "dir": "public",
+      "main": "index",
+      "type": "app",
+      "file": {
+        "img": {
+          "png$": true
+        },
+        "font": {
+          "json$": false
+        },
+        "lib": {
+          "([A-Z]|\\d)": false
+        },
+        "css": {
+          "([A-Z]|\\d)": false
+        },
+        "js": {
+          "([A-Z]|\\d)": false
+        },
+        "root": {
+          "([A-Z]|\\d)": false
+        }
+      }
+    }
+  },
+  "project": {
+    "eba": {
+      "root": "../scriptive.eba"
+    },
+    "lst": {
+      "root": "../scriptive.laisiangtho"
+    },
+    "lab": {
+      "root": "../scriptive.labu"
+    },
+    "lamal": {
+      "root": "../scriptive.lamal"
+    }
+  },
+  "developer": {
+    "package.json": "packageJSON",
+    "scriptive.json": "scriptiveJSON",
+    "gulpfile.js": "gulpfileJS",
+    "cmd.bat": "copy",
+    "asset": {
+      "js": true,
+      "less": true,
+      "sass": true
+    },
+    "config": {
+      "android": true,
+      "chrome": true,
+      "default": true,
+      "electron": true,
+      "ios": true
+    },
+    "dev": {
+      "css": {
+        "README.md": "copy"
+      },
+      "font": {
+        "README.md": "copy",
+        "config.json": "fontelloConfigJSON"
+      },
+      "js": {
+        "README.md": "copy"
+      },
+      "img": {
+        "README.md": "copy"
+      },
+      "lib": {
+        "README.md": "copy",
+        "scriptive.min.js": "copy"
+      },
+      "android.app.mobile.html": "copy",
+      "android.app.tablet.html": "copy",
+      "android.html": "copy",
+      "android.web.mobile.html": "copy",
+      "android.web.tablet.html": "copy",
+      "chrome.app.desktop.html": "copy",
+      "chrome.html": "copy",
+      "default.html": "copy",
+      "default.web.desktop.html": "copy",
+      "ios.app.mobile.html": "copy",
+      "ios.app.tablet.html": "copy",
+      "ios.html": "copy",
+      "ios.web.mobile.html": "copy",
+      "ios.web.tablet.html": "copy"
+    },
+    "dist": {},
+    "scripts": {
+      "task.js": "copy",
+      "build.js": "copy",
+      "download.js": "copy",
+      "developer.js": "copy",
+      "main.js": "copy"
+    },
+    "image": {
+      "android": true,
+      "chrome": true,
+      "default": true,
+      "electron": true,
+      "ios": true
+    }
+  },
+  "individual": {
+    "chrome": {
+      "dist": {
+        "file": {
+          "css": {
+            "(mobile|web|tablet)": false
+          },
+          "js": {
+            "(mobile|web|tablet)": false
+          },
+          "root": {
+            "(chrome)": true
+          }
+        }
+      }
+    },
+    "ios": {
+      "dist": {
+        "file": {
+          "css": {
+            "(desktop|web|android)": false
+          },
+          "js": {
+            "(desktop|web|chrome|android)": false
+          },
+          "root": {
+            "(desktop|web|android)": false,
+            "(ios|app)": true
+          }
+        }
+      }
+    },
+    "android": {
+      "dist": {
+        "file": {
+          "css": {
+            "(desktop|web|ios)": false
+          },
+          "js": {
+            "(desktop|web|chrome|ios)": false
+          },
+          "root": {
+            "(android|app)": true,
+            "(web)": false
+          }
+        }
+      }
+    },
+    "default": {
+      "dev": {
+        "main": "default"
+      },
+      "dist": {
+        "type": "web",
+        "file": {
+          "css": {
+            "(app)": false
+          },
+          "js": {
+            "(app)": false
+          },
+          "root": {
+            "(default|web)": true,
+            "(app)": false
+          }
+        }
+      }
+    },
+    "web": {
+      "dev": {
+        "main": "default"
+      },
+      "dist": {
+        "type": "web",
+        "file": {
+          "css": {
+            "(app)": false
+          },
+          "js": {
+            "(app)": false
+          },
+          "root": {
+            "(default|web)": true,
+            "(app)": false
+          }
+        }
+      }
+    },
+    "electron": {}
+  },
+  "gulp":{
+    "sass":{
+      "outputStyle": "compressed"
+    },
+    "js":{
+      "compress":true,
+      "preserveComments":"license"
+    },
+    "custom":{
+    }
+  }
+}
+```
