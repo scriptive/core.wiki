@@ -16,5 +16,6 @@
 
 ## Changed
  * handler -> handlerEventListener
+ * execute -> handlerEventExecutor
 
 ## Removed
