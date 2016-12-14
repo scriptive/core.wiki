@@ -15,5 +15,6 @@
  * unique id for localstorage
 
 ## Changed
+ * handler -> handlerEventListener
 
 ## Removed
